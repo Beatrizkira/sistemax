@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro - Usuário | SISTEMA X</title>
+  <link rel="stylesheet" href="styles.css"> <!-- inclua o CSS externo -->
+  <!-- Para ícones Bootstrap, se for usar: -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+  <div class="top-bar">
+    <h1 class="text-center">SISTEMA X</h1>
+  </div>
+
+  <div class="center-box">
+    <!-- Foto do usuário (Bootstrap Icons) -->
+    <div style="text-align:center; margin-bottom:6px; cursor:pointer;" onclick="window.location.href='inserirfoto.html';" id="fotoPerfil">
+      <i class="bi bi-person-circle" style="font-size:48px; color:#000;"></i><br>
+      <span style="font-size:1rem; color:#444;">Editar <i class="bi bi-pencil" style="font-size:1.1rem;vertical-align:middle;"></i></span>
+    </div>
+    <h2 style="font-size:1.3rem; font-weight:500; margin-bottom:10px;">Cadastro - Usuário</h2>
+    <form>
+      <div style="text-align:left; margin-bottom:8px;">
+        <label for="nome">Nome:</label>
+        <input id="nome" name="nome" type="text" class="form-control">
+      </div>
+      <div style="text-align:left; margin-bottom:8px;">
+        <label for="usuario">Usuário:</label>
+        <input id="usuario" name="usuario" type="text" class="form-control">
+      </div>
+      <div style="text-align:left; margin-bottom:8px;">
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email" class="form-control">
+      </div>
+      <div style="text-align:left; margin-bottom:10px;">
+        <label for="senha">Senha:</label>
+        <input id="senha" name="senha" type="password" class="form-control">
+      </div>
+      <button type="submit" class="btn-send">Cadastrar</button>
+    </form>
+    <button onclick="window.location.href='login.html';" class="btn-voltar" style="position:static; margin-top:10px;">Voltar</button>
+  </div>
+
+  <script>
+    // Carregar e exibir foto salva do localStorage
+    (function(){
+      const fotoPerfil = document.getElementById('fotoPerfil');
+      if (!fotoPerfil) return;
+
+      const fotoSalva = localStorage.getItem('fotoPerfil');
+      if (fotoSalva) {
+        // Cria um container com a foto como background
+        fotoPerfil.style.width = '120px';
+        fotoPerfil.style.height = '120px';
+        fotoPerfil.style.borderRadius = '50%';
+        fotoPerfil.style.margin = '0 auto 6px auto';
+        fotoPerfil.style.backgroundImage = `url(${fotoSalva})`;
+        fotoPerfil.style.backgroundSize = 'cover';
+        fotoPerfil.style.backgroundPosition = 'center';
+        fotoPerfil.style.border = '1px solid #ddd';
+        
+        // Cria elemento de texto "Editar" fora do círculo
+        const editText = document.createElement('div');
+        editText.style.textAlign = 'center';
+        editText.style.fontSize = '1rem';
+        editText.style.color = '#444';
+        editText.style.marginBottom = '12px';
+        editText.style.cursor = 'pointer';
+        editText.innerHTML = 'Editar <i class="bi bi-pencil" style="font-size:1.1rem;vertical-align:middle;margin-left:4px;"></i>';
+        editText.addEventListener('click', function(){
+          window.location.href = 'inserirfoto.html';
+        });
+        
+        fotoPerfil.innerHTML = '';
+        
+        // Insere a foto e depois o texto de editar
+        const container = fotoPerfil.parentNode;
+        fotoPerfil.parentNode.insertBefore(editText, fotoPerfil.nextSibling);
+      }
+    })();
+  </script>
+</body>
+</html>

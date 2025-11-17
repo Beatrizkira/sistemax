@@ -1,0 +1,37 @@
+.top-bar {
+    background: #3556a5;
+    color: #fff;
+    text-align: center;
+    padding: 5px 0 50px 0;
+    font-size: 1.0rem;
+}
+
+/* Barra de módulos */
+.modulos-bar {
+    background: #8bbbef;
+    padding: 12px 0 12px 10px;
+    font-size: 2rem;
+}
+
+/* Mensagens do sistema */
+.bottom-messages {
+    background: #8bbbef;
+    color: #fff;
+    font-size: 1rem;
+    padding-left: 9px;
+    margin-bottom: 2px;
+}
+
+/* Rodapé com logos */
+.footer {
+  background: #ececec;
+  text-align: center;
+  padding: 8px 0 0 0;
+  min-height: 8px;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  z-index: 100;
+}
+
+

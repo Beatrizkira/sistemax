@@ -1,0 +1,688 @@
+html, body {
+    height: 50%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 200px; /* Increased to accommodate messages and footer */
+}
+
+.content {
+    flex: 1 0 auto;
+}
+
+ .top-bar {
+      background: #3556a5;
+      color: #fff;
+      text-align: center;
+      padding: 0;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+.top-bar h1 {
+    font-size: 1.5rem;
+    margin: 0;
+    padding: 2px 0;
+}
+
+/* Barra de módulos */
+.modulos-bar {
+    background: #8bbbef;
+    padding: 3px;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.modulos-bar h2 {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* Botão de entrada */
+.entrada-btn {
+    background: #8bbbef;
+    color: #2b2a2a;
+    margin-top: 8px;
+    border: none;
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-size: 1.3rem;
+}
+
+/* Mensagens do sistema */
+.bottom-messages-container {
+    position: fixed;
+    bottom: 82px; /* Adjusted to be further above footer */
+    width: 100%;
+}
+
+.bottom-messages {
+    background: #6cacef;
+    color: #fff;
+    font-size: 1rem;
+    padding-left: 10px;
+    margin-bottom: 2px;
+}
+
+/* Rodapé com logos */
+footer {
+  background: #efefef;
+  text-align: center;
+  padding: 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer img {
+    margin: 0 40px;
+}
+
+a.novas-atualizacoes {
+    color: white;
+    text-decoration: none;
+}
+
+/* Tela Atualizações */
+body {
+        background: #f7f7fa;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+    .top-bar {
+        background: #3556a5;
+      color: #fff;
+      text-align: left;
+      padding: 0;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+    .main {
+        padding: 20px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .box, .info-box {
+        background: #f7f7fa;
+        border-radius: 20px;
+        /* Reduced horizontal padding so text appears more to the left */
+        padding: 30px 40px;
+        width: 95vw;
+        max-width: 1200px;
+        min-height: 500px;
+        font-size: 1.3rem;
+        color: #2b2b2b;
+        margin: 10px auto;
+        box-sizing: border-box;
+        box-shadow: 0 2px 10px rgba(80,80,80,0.05);
+    }
+        .info-box h2, .info-box p {
+            text-align: left;
+        }
+        .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+    }
+    .voltar-btn {
+        background: #6b7899;
+        color: #fff;
+        border: none;
+        padding: 8px 28px;
+        font-size: 1.2rem;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-left: 16px;
+    }
+    .button-container {
+        position: fixed;
+        bottom: 20px;
+        width: 100%;
+        text-align: right;
+        padding-right: 20px; /* Adiciona um espaçamento à direita */
+    }
+
+     /* Tela de Login */
+
+     body {
+    background: #fff;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    background: #3950a0;
+    color: #fff;
+    text-align: center;
+    font-size: 2rem;
+    padding: 10px 0;
+    letter-spacing: 2px;
+}
+.footer {
+    background: #f7f7fa;
+    border-top: 1.5px solid #dbdbdb;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 80px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-login {
+    margin: 40px auto 0 auto;
+    padding: 35px 24px 24px 24px;
+    border-radius: 20px;
+    background: #f7f7fa;
+    max-width: 370px;
+    box-shadow: 0 2px 10px rgba(80,80,80,0.05);
+    text-align: center;
+    border: none;
+}
+.login-icon {
+    background: #fff;
+    border-radius: 50%;
+    width: 68px;
+    height: 68px;
+    font-size: 2.8rem;
+    color: #222;
+    margin: -60px auto 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 8px #ddd;
+}
+.card-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: #111;
+}
+.form-control {
+    border-radius: 8px;
+}
+.btn {
+    border-radius: 8px;
+}
+.esqueci {
+    font-size: 0.97rem;
+    float: right;
+}
+
+/*Recuperar senha*/
+   body {
+      background: #fff;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    .top-bar {
+      background: #3556a5;
+      color: #fff;
+      text-align: center;
+      padding: 8px 0;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+    .center-box {
+      background: #fafafa;
+      border: 1.5px solid #888;
+      border-radius: 7px;
+      max-width: 520px;
+      margin: 60px auto 0 auto;
+      padding: 28px 30px 22px 30px;
+      box-shadow: 0 1px 8px rgba(0,0,0,0.03);
+      text-align: center;
+    }
+    .form-control {
+      width: 60%;
+      display: block;
+      margin: 0 auto 20px auto;
+      border-radius: 4px;
+      border:1px solid #aaa;
+      padding: 4px 8px;
+      font-size: 1rem;
+      background: #fff;
+    }
+    .btn-send {
+      width: 38%;
+      margin-top: 5px;
+      background: #8bbbef;
+      border: 1px solid #4474aa;
+      color: #1a1a1a;
+      border-radius: 4px;
+      font-size: 1rem;
+      padding: 4px 0;
+      cursor: pointer;
+    }
+    .btn-send:hover {
+      background: #4474aa;
+      color: #fff;
+    }
+    .btn-voltar {
+      position: fixed;
+      right: 30px;
+      bottom: 21px;
+      min-width: 70px;
+      background: #e9e9e9;
+      border: 1px solid #bbb;
+      color: #222;
+      border-radius: 6px;
+      font-size: 1rem;
+      padding: 3px 16px;
+      transition: background .2s;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+    }
+    .btn-voltar:hover {
+      background:#dedede;
+      color:#111;
+    }
+ 
+   /* Tela Nova Senha */
+   body {
+  background: #fff;
+  margin: 10;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.top-bar {
+  background: #3556a5;
+  color: #fff;
+  padding: 10px 10 10px 0;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.center-box {
+  background: #f6f6f6;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 48px auto 0 auto;
+  padding: 28px 64px 28px 64px;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.04);
+  text-align: center;
+  border: 1px  solid;
+}
+
+.center-box form {
+  margin-top: 0;
+}
+
+.center-box h2 {
+  margin-top: 0;
+  margin-bottom: 22px;
+  font-size: 1.7rem;
+  font-weight: bold;
+}
+
+.center-box label {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.form-control {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  padding: 1px 10px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  margin-bottom: 4px;
+}
+
+.btn-send {
+  width: 40%;
+  margin-top: 8px;
+  background: #8bbbef;
+  border: 1px solid #4474aa;
+  color: #1a1a1a;
+  border-radius: 5px;
+  font-size: 1.08rem;
+  padding: 6px 0;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+.btn-send:hover {
+  background: #4474aa;
+  color: #fff;
+}
+
+.btn-voltar {
+  position: fixed;
+  right: 30px;
+  bottom: 22px;
+  min-width: 70px;
+  background: #e9e9e9;
+  border: 1px solid #bbb;
+  color: #222;
+  border-radius: 6px;
+  font-size: 1rem;
+  padding: 4px 16px;
+  text-decoration: none;
+  text-align: center;
+  transition: background .2s;
+  cursor: pointer;
+}
+
+.btn-voltar:hover {
+  background: #dedede;
+  color: #111;
+} 
+
+/* Inserir Foto - centralizar layout */
+/* Inserir Foto - centralizar layout (ajustado para aparência da imagem) */
+.container-principal{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 140px);
+  padding-top: 20px;
+  box-sizing: border-box;
+}
+.card-upload{
+  background: transparent; /* manter aparência limpa semelhante à imagem */
+  border: none;
+  border-radius: 12px;
+  padding: 8px 16px 0 16px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: none;
+}
+.foto-perfil-area{
+  margin-bottom: 6px;
+}
+.foto-placeholder{
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: url('../img/usuario.png') center/contain no-repeat, transparent;
+  border: none;
+  display: block;
+  margin: 0 auto 12px auto;
+  font-size: 48px;
+}
+.label-inserir-foto{
+  display: block;
+  margin-top: 12px;
+  cursor: pointer;
+  color: #111;
+  font-size: 22px;
+  text-decoration: none;
+}
+.btn-salvar{
+  background: #7f8cff; /* tom azulado */
+  border: none;
+  color: #0b0b0b;
+  width: 220px;
+  padding: 10px 0;
+  border-radius: 999px; /* pill */
+  font-size: 22px;
+  margin: 18px auto 12px auto;
+  display: block;
+  cursor: pointer;
+  box-shadow: none;
+}
+.btn-salvar:active{opacity:0.9}
+.barra-inferior{
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+}
+.barra-inferior .btn-voltar{
+  position: static;
+  margin: 8px auto 40px auto;
+  display: inline-block;
+  width: 180px;
+  padding: 8px 0;
+  border-radius: 999px;
+  background:#e0e0e0;
+  border:none;
+  font-size:18px;
+  color:#111;
+}
+
+/* Responsivo: reduzir tamanhos em telas pequenas */
+@media (max-width: 420px){
+  .foto-placeholder{width:160px;height:160px}
+  .btn-salvar{width:180px;font-size:18px}
+  .barra-inferior .btn-voltar{width:160px;font-size:16px}
+}
+
+/* Cadastro do Usuário */
+body {
+  background: #fff;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+ .top-bar {
+      background: #3556a5;
+      color: #fff;
+      text-align: center;
+      padding: 0;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+
+.top-bar h1, .top-bar .text-center {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.center-box {
+  background: #f6f6f6;
+  border-radius: 14px;
+  max-width: 600px;
+  margin: 30px auto 0 auto;
+  padding: 32px 100px 35px 100px;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.04);
+  text-align: center;
+  border: 2px solid #bbb;
+}
+
+.center-box h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.45rem;
+  font-weight: bold;
+}
+
+.center-box label {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.form-control {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  padding: 7px 10px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  margin-bottom: 7px;
+}
+
+.btn-send {
+  width: 70%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background: #8bbbef;
+  border: 1px solid #4474aa;
+  color: #1a1a1a;
+  border-radius: 5px;
+  font-size: 1.08rem;
+  padding: 7px 0;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+.btn-send:hover {
+  background: #4474aa;
+  color: #fff;
+}
+
+.btn-voltar {
+  background: #e9e9e9;
+  border: 1px solid #bbb;
+  color: #222;
+  border-radius: 6px;
+  font-size: 1rem;
+  padding: 4px 16px;
+  text-decoration: none;
+  text-align: center;
+  transition: background .2s;
+  cursor: pointer;
+  min-width: 70px;
+}
+
+.btn-voltar:hover {
+  background: #dedede;
+  color: #111;
+}
+
+/* Inserir foto de perfil - versão final para centralização e responsividade
+   Escopado para não afetar outras telas: use a classe .inserir-foto-root no HTML */
+.inserir-foto-root {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+  align-items: flex-start; /* mantém conteúdo a partir do topo */
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding-top: 0; /* removido espaçamento superior para subir o conteúdo */
+  padding-bottom: 60px;
+  position: relative;
+}
+
+/* Card central, com aparência limpa e centrado */
+.card-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 28px 36px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  max-width: 420px;
+  width: 100%;
+  margin: -28px auto 0 auto; /* sobe o card mais para cima */
+}
+
+/* Área da foto e texto de inserção */
+.foto-perfil-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+/* Círculo da foto - maior e centralizado */
+.foto-placeholder {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 12px;
+  border: 1px solid #eee;
+  background-size: contain;
+  background-position: center;
+}
+
+.icone-usuario-placeholder {
+  font-size: 96px;
+  color: #b0b0b0;
+}
+
+.label-inserir-foto {
+  color: #111;
+  font-size: 18px;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-top: 6px;
+}
+
+.label-inserir-foto:hover { color: #007bff; }
+
+/* Botão Salvar (dentro do card) */
+.btn-salvar {
+  width: 220px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 999px;
+  font-size: 18px;
+  cursor: pointer;
+  background-color: #7f8cff;
+  color: white;
+  transition: background-color 0.2s ease;
+  margin-top: 12px;
+}
+
+.btn-salvar:hover { background-color: #6c73ff; }
+.card-upload .btn-voltar {
+  position: static !important; /* anula regras anteriores que usavam fixed */
+  display: block;
+  width: 220px; /* igual ao botão Salvar */
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: #b0adad;
+  border: none;
+  font-size: 16px;
+  color: #111;
+  margin: 12px auto 4px auto;
+  box-sizing: border-box;
+}
+
+/* keep a fallback class in case .barra-inferior is still used elsewhere */
+.barra-inferior{
+  display:block;
+}
+
+.barra-inferior .btn-voltar:hover { background-color: #aca4a4; }
+
+@media (max-width: 480px) {
+  .foto-placeholder { width: 140px; height: 140px; }
+  .btn-salvar, .barra-inferior .btn-voltar { width: 180px; }
+  .card-upload { padding: 20px; }
+}
+
+/* Forçar centralização do container principal e do card (corrige comportamento em algumas telas) */
+.container-principal{
+  width: 100%;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  box-sizing: border-box;
+}
+.card-upload{
+  margin: 0 auto !important;
+  align-self: center !important;
+}

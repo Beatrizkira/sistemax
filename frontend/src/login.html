@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>SISTEMA X</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body style="background:#fff; margin:0; padding:0;">
+
+  <!-- Topo do sistema -->
+  <div class="top-bar" style="background:#3556a5; color:#fff; text-align:center; padding:5px 0; font-size:2rem;">
+    SISTEMA X
+  </div>
+
+  <!-- Área de login centralizada -->
+ <div style="
+  background:#f6f6f6;
+  border-radius:5px;
+  margin:20px auto 0 auto; /* Menor margem superior */
+    max-width:400px;
+  padding:20px 5px 10px 10px;
+  box-shadow:0 1px 5px rgba(0,0,0,0.04);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+">
+    <i class="bi bi-person-circle" style="font-size:60px; color:#000; margin-bottom:10px;"></i>
+    <h2 style="font-size:1.5rem; font-weight:bold; text-align:center; margin-bottom:10px;">Sistema X</h2>
+    <form>
+      <div class="mb-2" style="width:100%;">
+        <label for="login" class="form-label" style="margin-top:30px; font-weight300;">Login:</label>
+        <input type="text" id="login" name="login" class="form-control" style="border-radius:10px;width:110%">
+      </div>
+      <div class="mb-3" style="width:100%;">
+        <label for="senha" class="form-label" style="margin-top:10px; font-weight400;">Senha:</label>
+        <input type="password" id="senha" name="senha" class="form-control" style="border-radius:10px;width:110%">
+      </div>
+      <div class="mb-3" style="width:100%; text-align: right;">
+        <a href="esquecisenha.html" style="font-size:1rem;">Esqueci a senha</a>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:110%; margin-bottom:10px; border-radius:10px; font-size:1rem;">Entrar</button>
+  <button type="button" class="btn btn-secondary" id="btnCadastrar" style="width:110%; margin-bottom:10px; border-radius:10px; font-size:1rem;">Cadastrar</button>
+    </form>
+    <script>
+      document.getElementById('btnCadastrar').addEventListener('click', function() {
+        window.location.href = 'cadastrousuario.html';
+      });
+    </script>
+  </body>
+
+<!-- Rodapé fixo e menor -->
+ <footer class="footer d-flex justify-content-center align-items-center" style="
+    background:#ececec;
+    text-align:center;
+    padding:10px 0 0 0;   /* Menor padding */
+    position: fixed;
+    left:0;
+    bottom:0;
+    width:100%;
+">
+    <img src="../img/fmu.png" alt="FMU" height="78" style="margin:0 16px;">
+    <img src="../img/logo.png" alt="Sala Livre" height="60" style="margin:0 16px;">
+    <img src="../img/compratica.png" alt="Comprática" height="60" style="margin:0 16px;">
+</footer>
+</body>
+</html>

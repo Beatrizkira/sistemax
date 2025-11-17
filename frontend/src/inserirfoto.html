@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Inserir Foto de Perfil | SISTEMA X</title>
+  <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+<div class="inserir-foto-root">
+    <div class="container-principal">
+    <div class="card-upload">
+        <div class="foto-perfil-area">
+            <div class="foto-placeholder" id="fotoVisualizacao">
+                <div class="icone-usuario-placeholder">👤</div>
+                </div>
+            <input type="file" id="inputFoto" accept="image/*" style="display: none;">
+            <label for="inputFoto" class="label-inserir-foto">Inserir Foto</label>
+        </div>
+
+        <button class="btn-salvar" id="btnSalvar">Salvar</button>
+        <button class="btn-voltar" onclick="window.location.href='cadastrousuario.html';" style="margin-top:12px;">Voltar</button>
+    </div>
+    </div>
+</div>
+
+<script>
+    // Pré-visualização da imagem selecionada no círculo
+    (function(){
+        const input = document.getElementById('inputFoto');
+        const visualizacao = document.getElementById('fotoVisualizacao');
+        if (!input || !visualizacao) return;
+        const iconePlaceholder = visualizacao.querySelector('.icone-usuario-placeholder');
+
+        input.addEventListener('change', function(e){
+            const file = e.target.files && e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(ev){
+                // Esconde o ícone de placeholder (se existir)
+                if (iconePlaceholder) iconePlaceholder.style.display = 'none';
+                // Define a imagem como background da div
+                visualizacao.style.backgroundImage = `url(${ev.target.result})`;
+                visualizacao.style.backgroundSize = 'cover';
+                visualizacao.style.backgroundPosition = 'center';
+            };
+            reader.readAsDataURL(file);
+        });
+    })();
+
+    // Salvar foto em localStorage
+    (function(){
+        const btnSalvar = document.getElementById('btnSalvar');
+        const fotoVisualizacao = document.getElementById('fotoVisualizacao');
+        if (!btnSalvar || !fotoVisualizacao) return;
+
+        btnSalvar.addEventListener('click', function(e){
+            e.preventDefault();
+            // Pega o background-image do círculo
+            const bgImage = fotoVisualizacao.style.backgroundImage;
+            if (bgImage && bgImage !== 'none') {
+                // Extrai a URL de dentro de url()
+                const fotoUrl = bgImage.replace(/url\(['"]?([^'")]+)['"]?\)/g, '$1');
+                // Salva no localStorage
+                localStorage.setItem('fotoPerfil', fotoUrl);
+                // Redireciona para cadastro
+                window.location.href = 'cadastrousuario.html';
+            } else {
+                alert('Por favor, selecione uma foto antes de salvar.');
+            }
+        });
+    })();
+</script>
+</body>
+</html>
