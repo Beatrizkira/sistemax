@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Permissão de Usuário</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="styles.css">
+</head>
+</head>
+<body>
+  <div class="custom-navbar">
+    <div class="custom-navbar-title">Cadastro</div>
+    <div class="custom-navbar-submenu active">Usuários</div>
+  </div>
+
+  <div class="user-table-container">
+    <div class="table-wrapper">
+      <table class="table table-bordered">
+        <thead>
+          <tr>
+            <th class="checkbox-column"></th>
+            <th>Cód</th>
+            <th>Nome</th>
+            <th>Usuário</th>
+            <th>Email</th>
+            <th>Senha</th>
+            <th>Anexo</th>
+            <th>Permissão</th>
+            <th>Acesso?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" class="form-check-input"></td>
+            <td>01</td>
+            <td>João Silva</td>
+            <td>Joao.silva</td>
+            <td>joaosilva@gmail.com</td>
+            <td>*******</td>
+            <td>Sim</td>
+            <td>Sim</td>
+            <td>Acesso total</td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="form-check-input"></td>
+            <td>02</td>
+            <td>Maria Aparecida</td>
+            <td>Mari.aparecida</td>
+            <td>mariaparecida@gmail.com</td>
+            <td>*******</td>
+            <td></td>
+            <td>Permitir</td>
+            <td>Sem acesso</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <button class="btn btn-outline-primary voltar-btn" onclick="window.location.href='modulos.html'">
+    <i class="bi bi-arrow-left"></i> Voltar
+  </button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="modalPermissao" tabindex="-1" aria-labelledby="modalPermissaoLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <form>
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalPermissaoLabel">Editar Permissões</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label">Usuário:</label>
+              <input type="text" id="usuarioNome" class="form-control" readonly>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="checkbox" id="acessoTotal">
+              <label class="form-check-label" for="acessoTotal">
+                Acesso Total
+              </label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="checkbox" id="leitura">
+              <label class="form-check-label" for="leitura">
+                Leitura
+              </label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="checkbox" id="escrita">
+              <label class="form-check-label" for="escrita">
+                Escrita
+              </label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="checkbox" id="restrito">
+              <label class="form-check-label" for="restrito">
+                Restrito
+              </label>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-primary">Salvar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function carregarUsuario(nome) {
+      document.getElementById('usuarioNome').value = nome;
+    }
+  </script>
+</body>
+</html>

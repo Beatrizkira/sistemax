@@ -149,66 +149,105 @@ body {
         padding-right: 20px; /* Adiciona um espaçamento à direita */
     }
 
-     /* Tela de Login */
+/* Tela de Login */
+.login-page {
+  background: #fff;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
 
-     body {
-    background: #fff;
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+.login-card {
+  background: linear-gradient(180deg, #ededed 0%, #d7d7d7 100%);
+  border: 1.8px solid #bfbfbf;
+  border-radius: 28px;
+  margin: 0 auto 12px auto;
+  max-width: 520px;
+  width: calc(100% - 20px);
+  padding: 22px 48px 22px 48px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
 }
-.header {
-    background: #3950a0;
-    color: #fff;
-    text-align: center;
-    font-size: 2rem;
-    padding: 10px 0;
-    letter-spacing: 2px;
-}
-.footer {
-    background: #f7f7fa;
-    border-top: 1.5px solid #dbdbdb;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    height: 80px;
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.card-login {
-    margin: 40px auto 0 auto;
-    padding: 35px 24px 24px 24px;
-    border-radius: 20px;
-    background: #f7f7fa;
-    max-width: 370px;
-    box-shadow: 0 2px 10px rgba(80,80,80,0.05);
-    text-align: center;
-    border: none;
-}
+
 .login-icon {
-    background: #fff;
-    border-radius: 50%;
-    width: 68px;
-    height: 68px;
-    font-size: 2.8rem;
-    color: #222;
-    margin: -60px auto 10px auto;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 0 8px #ddd;
+  font-size: 64px;
+  color: #000;
+  margin-bottom: 12px;
 }
-.card-title {
-    font-size: 2rem;
-    font-weight: bold;
-    margin-bottom: 18px;
-    color: #111;
+
+.login-title {
+  font-size: 1.65rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 4px;
+  color: #111;
 }
-.form-control {
-    border-radius: 8px;
+
+.login-form {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.login-form .form-group {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.login-form .form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #222;
+}
+
+.login-form .form-control {
+  border-radius: 12px;
+  border: 1.5px solid #dad6d6;
+  padding: 10px 12px;
+  font-size: 1rem;
+}
+
+.forgot-wrapper {
+  width: 100%;
+  text-align: right;
+  margin-bottom: 14px;
+}
+
+.forgot-link {
+  font-size: 0.95rem;
+  color: #1c3d94;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.login-card .btn {
+  width: 100%;
+  border-radius: 14px;
+  font-size: 1rem;
+  padding: 10px 0;
+  margin-bottom: 10px;
+  border: none;
+  transition: filter 0.2s;
+}
+
+.btn-enter {
+  background: #4011ff;
+  color: #fff;
+  box-shadow: inset 0 -3px rgba(0, 0, 0, 0.15);
+}
+.btn-register {
+  background: #f2f2f2;
+  color: #111;
+  border: 1px solid #cfcfcf;
+  box-shadow: inset 0 -2px rgba(0, 0, 0, 0.08);
 }
 .btn {
     border-radius: 8px;
@@ -268,21 +307,13 @@ body {
       background: #4474aa;
       color: #fff;
     }
-    .btn-voltar {
+    .voltar-btn {
       position: fixed;
-      right: 30px;
-      bottom: 21px;
-      min-width: 70px;
-      background: #e9e9e9;
-      border: 1px solid #bbb;
-      color: #222;
-      border-radius: 6px;
-      font-size: 1rem;
-      padding: 3px 16px;
-      transition: background .2s;
-      cursor: pointer;
-      text-decoration: none;
-      text-align: center;
+      right: 10px;
+      bottom: 130px;     /* Fica acima do rodapé (ajuste se necessário) */
+      border-radius: 8px;
+      font-size: 1.06rem;
+      z-index: 999;
     }
     .btn-voltar:hover {
       background:#dedede;
@@ -366,27 +397,29 @@ body {
   color: #fff;
 }
 
-.btn-voltar {
+.voltar-btn {
   position: fixed;
-  right: 30px;
-  bottom: 22px;
-  min-width: 70px;
-  background: #e9e9e9;
-  border: 1px solid #bbb;
-  color: #222;
-  border-radius: 6px;
-  font-size: 1rem;
-  padding: 4px 16px;
-  text-decoration: none;
-  text-align: center;
-  transition: background .2s;
-  cursor: pointer;
+  right: 10px;
+  bottom: 130px;     /* Fica acima do rodapé (ajuste se necessário) */
+  border-radius: 8px;
+  font-size: 1.06rem;
+  z-index: 999;
 }
 
 .btn-voltar:hover {
   background: #dedede;
   color: #111;
 } 
+
+.btn-voltar-pill {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  padding: 6px 24px;
+  border-radius: 999px;
+  min-width: 110px;
+  text-align: center;
+}
 
 /* Inserir Foto - centralizar layout */
 /* Inserir Foto - centralizar layout (ajustado para aparência da imagem) */
@@ -551,12 +584,13 @@ body {
   color: #222;
   border-radius: 6px;
   font-size: 1rem;
-  padding: 4px 16px;
+  padding: 7px 0;
   text-decoration: none;
   text-align: center;
   transition: background .2s;
   cursor: pointer;
-  min-width: 70px;
+  width: 70%;
+  margin: 0 auto;
 }
 
 .btn-voltar:hover {
@@ -685,4 +719,278 @@ body {
 .card-upload{
   margin: 0 auto !important;
   align-self: center !important;
+}
+
+/* Modulos */
+.modulos-page {
+  font-family: Arial, sans-serif;
+  background: #fdfdfd;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.top-bar {
+  background: #3556a5;
+  color: #fff;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+.top-bar h1 {
+  font-size: 1.6rem;
+  margin: 0;
+  font-weight: 600;
+}
+.sub-header {
+  background: #72a0e3;
+  padding: 10px 20px;
+  color: #fff;
+  font-size: 1.35rem;
+  text-align: left;
+}
+.modulos-container {
+  flex: 1;
+  padding: 28px 30px 120px;
+  display: flex;
+  gap: 24px;
+}
+.sidebar {
+  width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.submenu-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+}
+.submenu-panel {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 4px;
+  border-radius: 8px;
+  background: transparent;
+  min-width: 210px;
+}
+.submenu-panel.active {
+  display: flex;
+}
+.submenu-btn {
+  border: none;
+  border-radius: 6px;
+  background: #d4d2d2;
+  padding: 8px 18px;
+  text-align: left;
+  font-size: 1rem;
+  color: #222;
+  transition: background 0.2s;
+  box-shadow: inset 0 -1px rgba(0,0,0,0.08);
+  outline: none;
+  appearance: none;
+  text-decoration: none;
+}
+.submenu-btn:hover {
+  background: #dfdddd;
+}
+.modulo-btn {
+  border: none;
+  border-radius: 6px;
+  background: #bebaba;
+  color: #1f1f1f;
+  font-size: 1.05rem;
+  text-align: left;
+  padding: 10px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s;
+  box-shadow: inset 0 -2px rgba(0,0,0,0.08);
+  outline: none;
+  appearance: none;
+  text-decoration: none;
+}
+.modulo-btn .arrow {
+  font-size: 1.25rem;
+}
+.modulo-btn:hover,
+.modulo-btn:focus {
+  background: #d7d4d4;
+}
+.bottom-bar {
+  background: #ededed;
+  padding: 10px 0;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+.bottom-bar img {
+  height: 46px;
+  object-fit: contain;
+}
+.bottom-bar img:first-child,
+.bottom-bar img:nth-child(2),
+.bottom-bar img:nth-child(3) {
+  height: 46px;
+}
+
+.voltar-btn {
+  position: fixed;
+  right: 10px;
+  bottom: 130px;     /* Fica acima do rodapé (ajuste se necessário) */
+  border-radius: 8px;
+  font-size: 1.06rem;
+  z-index: 999;
+}
+/* Responsivo mínimo */
+@media (max-width: 700px) {
+  .modulos-container {
+    justify-content: center;
+  }
+  .sidebar {
+    width: 200px;
+  }
+  .submenu-wrapper {
+    justify-content: center;
+  }
+  .bottom-bar {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .footer {
+    background: #efefef;
+    text-align: center;
+    padding: 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .footer img {
+      margin: 0 40px;
+  }
+
+}
+
+/* Usuario/Interno */
+
+.custom-navbar {
+  background-color: #2866c7;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.custom-navbar-title {
+  color: #fff;
+  font-size: 20px;
+  padding: 8px 20px;
+  font-weight: 600;
+}
+
+.custom-navbar-submenu {
+  background-color: #7fadf7;
+  color: #27468a;
+  font-size: 16px;
+  padding: 6px 20px;
+  cursor: pointer;
+}
+
+.custom-navbar-submenu.active {
+  background-color: #7fadf7;
+  font-weight: 500;
+}
+
+body {
+  background-color: #e8e4dc;
+  margin: 0;
+  padding: 0;
+}
+
+.user-table-container {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+}
+
+.table-wrapper {
+  background-color: #fff;
+  padding: 0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.table {
+  margin-bottom: 0;
+  font-size: 14px;
+  width: 100%;
+}
+
+.table thead th {
+  background-color: #b8d4ff;
+  color: #000;
+  font-weight: 500;
+  padding: 10px;
+  border: 1px solid #999;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table tbody td {
+  padding: 10px;
+  border: 1px solid #999;
+  background-color: #fff;
+  vertical-align: middle;
+}
+
+.table tbody td:first-child {
+  text-align: center;
+  width: 40px;
+}
+
+.checkbox-column {
+  width: 40px;
+  text-align: center;
+}
+
+.btn-voltar {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #d3d3d3;
+  border: 1px solid #999;
+  color: #000;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.voltar-btn {
+  position: fixed;
+  right: 10px;
+  bottom: 130px;     /* Fica acima do rodapé (ajuste se necessário) */
+  border-radius: 8px;
+  font-size: 1.06rem;
+  z-index: 999;
+}
+/* Modal personalizado */
+.modal-header {
+  background-color: #2866c7;
+  color: #fff;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.btn-close {
+  filter: brightness(0) invert(1);
 }

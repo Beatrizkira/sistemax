@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SISTEMA X</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> <!-- Chama o arquivo CSS separado -->
+</head>
+<body class="modulos-page">
+    <header class="top-bar">
+        <h1>SISTEMA X</h1>
+    </header>
+
+    <div class="sub-header">Módulos</div>
+
+    <main class="modulos-container">
+        <div class="sidebar">
+            <button class="modulo-btn" type="button" data-target="cadastros">
+                Cadastros <span class="arrow">&rarr;</span>
+            </button>
+            <button class="modulo-btn" type="button" data-target="at">
+                AT - Acomp. Trabalho <span class="arrow">&rarr;</span>
+            </button>
+            <button class="modulo-btn" type="button">
+                Orçamento
+            </button>
+            <button class="modulo-btn" type="button">
+                Financeiro
+            </button>
+        </div>
+
+        <div class="submenu-wrapper">
+            <div class="submenu-panel active" data-panel="cadastros">
+                <a href="usuariointerno.html" class="submenu-btn" role="button">Usuário / Interno</a>
+                <button class="submenu-btn" type="button">Participantes</button>
+                <button class="submenu-btn" type="button">Negócios</button>
+                <button class="submenu-btn" type="button">Tema</button>
+            </div>
+
+            <div class="submenu-panel" data-panel="at">
+                <button class="submenu-btn" type="button">AT</button>
+                <button class="submenu-btn" type="button">Lista de AT</button>
+                <button class="submenu-btn" type="button">Lista de anexos</button>
+            </div>
+        </div>
+    </main>
+    <!-- Botão Voltar no canto direito acima do rodapé -->
+<button class="btn btn-outline-primary voltar-btn" onclick="window.location.href='login.html'">
+    <i class="bi bi-arrow-left"></i> Voltar
+  </button>
+
+    <footer class="footer d-flex justify-content-center align-items-center">
+        <img src="../img/fmu.png" alt="FMU" height="98">
+        <img src="../img/logo.png" alt="Sala Livre" height="60">
+        <img src="../img/compratica.png" alt="Comprática" height="65">
+    </footer
+    <script>
+        const moduleButtons = document.querySelectorAll('.modulo-btn');
+        const panels = document.querySelectorAll('.submenu-panel');
+
+        moduleButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const target = btn.getAttribute('data-target');
+
+                panels.forEach(panel => {
+                    panel.classList.remove('active');
+                });
+
+                if (!target) return;
+
+                const activePanel = document.querySelector(`.submenu-panel[data-panel="${target}"]`);
+                if (activePanel) {
+                    activePanel.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
